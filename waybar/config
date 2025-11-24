@@ -1,0 +1,28 @@
+{
+  "layer": "top",
+  "position": "top",
+  "modules-left": ["workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": ["pulseaudio", "network", "battery"],
+
+  "workspaces": {
+    "all-outputs": true,
+    "disable-scroll": false
+  },
+
+  "clock": {
+    "format": "{:%H:%M:%S}"
+  },
+
+  "pulseaudio": {
+    "format": "{volume}%"
+  },
+
+  "network": {
+    "interface": "wlan0"
+  },
+
+  "battery": {
+    "format": "{capacity}%"
+  }
+}
